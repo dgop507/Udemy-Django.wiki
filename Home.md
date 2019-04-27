@@ -14,4 +14,4 @@
 2. `python manage.py makemigrations`
 
 ### Starting server
-python manage.py runserver
+`python manage.py runserver`
