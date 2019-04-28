@@ -1,7 +1,7 @@
 ## Django Commands
 
 ### Activating virtual environment
-`conda activate myDjango env`
+`conda activate myDjangoEnv`
 
 ### Starting a new project
 `django-admin startproject <<project_name>>`
