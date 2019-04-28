@@ -15,3 +15,6 @@
 
 ### Starting server
 `python manage.py runserver`
+
+### Creating superuser
+`python manage.py createsuperuser`
